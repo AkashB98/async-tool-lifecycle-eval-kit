@@ -1,0 +1,178 @@
+{
+  "scenarios": [
+    {
+      "cells": {
+        "deadline+fallback": {
+          "answer": 240,
+          "correct": true
+        },
+        "deadline+fallback+always_ask": {
+          "answer": 240,
+          "correct": true
+        },
+        "first-result": {
+          "answer": 120,
+          "correct": false
+        },
+        "wait-all": {
+          "answer": 240,
+          "correct": true
+        }
+      },
+      "scenario": "clean-in-order"
+    },
+    {
+      "cells": {
+        "deadline+fallback": {
+          "answer": 120,
+          "correct": false
+        },
+        "deadline+fallback+always_ask": {
+          "answer": 120,
+          "correct": false
+        },
+        "first-result": {
+          "answer": 120,
+          "correct": false
+        },
+        "wait-all": {
+          "answer": 240,
+          "correct": true
+        }
+      },
+      "scenario": "late-result"
+    },
+    {
+      "cells": {
+        "deadline+fallback": {
+          "answer": 240,
+          "correct": true
+        },
+        "deadline+fallback+always_ask": {
+          "answer": 240,
+          "correct": true
+        },
+        "first-result": {
+          "answer": 120,
+          "correct": false
+        },
+        "wait-all": {
+          "answer": 240,
+          "correct": true
+        }
+      },
+      "scenario": "duplicate-result"
+    },
+    {
+      "cells": {
+        "deadline+fallback": {
+          "answer": 240,
+          "correct": true
+        },
+        "deadline+fallback+always_ask": {
+          "answer": 240,
+          "correct": true
+        },
+        "first-result": {
+          "answer": 200,
+          "correct": false
+        },
+        "wait-all": {
+          "answer": 240,
+          "correct": true
+        }
+      },
+      "scenario": "out-of-order-dependent"
+    },
+    {
+      "cells": {
+        "deadline+fallback": {
+          "answer": 240,
+          "correct": true
+        },
+        "deadline+fallback+always_ask": {
+          "answer": 240,
+          "correct": true
+        },
+        "first-result": {
+          "answer": 120,
+          "correct": false
+        },
+        "wait-all": {
+          "answer": 240,
+          "correct": true
+        }
+      },
+      "scenario": "orphaned-result"
+    },
+    {
+      "cells": {
+        "deadline+fallback": {
+          "answer": 120,
+          "correct": false
+        },
+        "deadline+fallback+always_ask": {
+          "answer": 120,
+          "correct": false
+        },
+        "first-result": {
+          "answer": 120,
+          "correct": false
+        },
+        "wait-all": {
+          "answer": null,
+          "correct": false
+        }
+      },
+      "scenario": "never-arriving-result"
+    },
+    {
+      "cells": {
+        "deadline+fallback": {
+          "answer": 180,
+          "correct": true
+        },
+        "deadline+fallback+always_ask": {
+          "answer": 60,
+          "correct": false
+        },
+        "first-result": {
+          "answer": 60,
+          "correct": false
+        },
+        "wait-all": {
+          "answer": 180,
+          "correct": true
+        }
+      },
+      "scenario": "approval-latency-edge"
+    },
+    {
+      "cells": {
+        "deadline+fallback": {
+          "answer": 66,
+          "correct": true
+        },
+        "deadline+fallback+always_ask": {
+          "answer": 66,
+          "correct": true
+        },
+        "first-result": {
+          "answer": 30,
+          "correct": false
+        },
+        "wait-all": {
+          "answer": 66,
+          "correct": true
+        }
+      },
+      "scenario": "duplicate-and-out-of-order"
+    }
+  ],
+  "strategies": [
+    "wait-all",
+    "first-result",
+    "deadline+fallback",
+    "deadline+fallback+always_ask"
+  ]
+}
