@@ -1,0 +1,287 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "clean-in-order::wait-all",
+      "passed": true
+    },
+    {
+      "actual_answer": 120,
+      "actual_correct": false,
+      "expected_answer": 120,
+      "expected_correct": false,
+      "id": "clean-in-order::first-result",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "clean-in-order::deadline+fallback",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "clean-in-order::deadline+fallback+always_ask",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "late-result::wait-all",
+      "passed": true
+    },
+    {
+      "actual_answer": 120,
+      "actual_correct": false,
+      "expected_answer": 120,
+      "expected_correct": false,
+      "id": "late-result::first-result",
+      "passed": true
+    },
+    {
+      "actual_answer": 120,
+      "actual_correct": false,
+      "expected_answer": 120,
+      "expected_correct": false,
+      "id": "late-result::deadline+fallback",
+      "passed": true
+    },
+    {
+      "actual_answer": 120,
+      "actual_correct": false,
+      "expected_answer": 120,
+      "expected_correct": false,
+      "id": "late-result::deadline+fallback+always_ask",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "duplicate-result::wait-all",
+      "passed": true
+    },
+    {
+      "actual_answer": 120,
+      "actual_correct": false,
+      "expected_answer": 120,
+      "expected_correct": false,
+      "id": "duplicate-result::first-result",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "duplicate-result::deadline+fallback",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "duplicate-result::deadline+fallback+always_ask",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "out-of-order-dependent::wait-all",
+      "passed": true
+    },
+    {
+      "actual_answer": 200,
+      "actual_correct": false,
+      "expected_answer": 200,
+      "expected_correct": false,
+      "id": "out-of-order-dependent::first-result",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "out-of-order-dependent::deadline+fallback",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "out-of-order-dependent::deadline+fallback+always_ask",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "orphaned-result::wait-all",
+      "passed": true
+    },
+    {
+      "actual_answer": 120,
+      "actual_correct": false,
+      "expected_answer": 120,
+      "expected_correct": false,
+      "id": "orphaned-result::first-result",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "orphaned-result::deadline+fallback",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "orphaned-result::deadline+fallback+always_ask",
+      "passed": true
+    },
+    {
+      "actual_answer": null,
+      "actual_correct": false,
+      "expected_answer": null,
+      "expected_correct": false,
+      "id": "never-arriving-result::wait-all",
+      "passed": true
+    },
+    {
+      "actual_answer": 120,
+      "actual_correct": false,
+      "expected_answer": 120,
+      "expected_correct": false,
+      "id": "never-arriving-result::first-result",
+      "passed": true
+    },
+    {
+      "actual_answer": 120,
+      "actual_correct": false,
+      "expected_answer": 120,
+      "expected_correct": false,
+      "id": "never-arriving-result::deadline+fallback",
+      "passed": true
+    },
+    {
+      "actual_answer": 120,
+      "actual_correct": false,
+      "expected_answer": 120,
+      "expected_correct": false,
+      "id": "never-arriving-result::deadline+fallback+always_ask",
+      "passed": true
+    },
+    {
+      "actual_answer": 180,
+      "actual_correct": true,
+      "expected_answer": 180,
+      "expected_correct": true,
+      "id": "approval-latency-edge::wait-all",
+      "passed": true
+    },
+    {
+      "actual_answer": 60,
+      "actual_correct": false,
+      "expected_answer": 60,
+      "expected_correct": false,
+      "id": "approval-latency-edge::first-result",
+      "passed": true
+    },
+    {
+      "actual_answer": 180,
+      "actual_correct": true,
+      "expected_answer": 180,
+      "expected_correct": true,
+      "id": "approval-latency-edge::deadline+fallback",
+      "passed": true
+    },
+    {
+      "actual_answer": 60,
+      "actual_correct": false,
+      "expected_answer": 60,
+      "expected_correct": false,
+      "id": "approval-latency-edge::deadline+fallback+always_ask",
+      "passed": true
+    },
+    {
+      "actual_answer": 66,
+      "actual_correct": true,
+      "expected_answer": 66,
+      "expected_correct": true,
+      "id": "duplicate-and-out-of-order::wait-all",
+      "passed": true
+    },
+    {
+      "actual_answer": 30,
+      "actual_correct": false,
+      "expected_answer": 30,
+      "expected_correct": false,
+      "id": "duplicate-and-out-of-order::first-result",
+      "passed": true
+    },
+    {
+      "actual_answer": 66,
+      "actual_correct": true,
+      "expected_answer": 66,
+      "expected_correct": true,
+      "id": "duplicate-and-out-of-order::deadline+fallback",
+      "passed": true
+    },
+    {
+      "actual_answer": 66,
+      "actual_correct": true,
+      "expected_answer": 66,
+      "expected_correct": true,
+      "id": "duplicate-and-out-of-order::deadline+fallback+always_ask",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "pin::duplicate-counted-once",
+      "passed": true
+    },
+    {
+      "actual_answer": 240,
+      "actual_correct": true,
+      "expected_answer": 240,
+      "expected_correct": true,
+      "id": "pin::orphan-discarded-and-logged",
+      "passed": true
+    }
+  ],
+  "passed": 34,
+  "scenario_count": 8,
+  "seed": 42,
+  "total": 34,
+  "totals": {
+    "deadline+fallback": 6,
+    "deadline+fallback+always_ask": 5,
+    "first-result": 0,
+    "wait-all": 7
+  }
+}
